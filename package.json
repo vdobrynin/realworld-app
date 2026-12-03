@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^17.3.13",
-    "@angular/cli": "^17.3.13",
+    "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "17.0.7",
     "@cypress/schematic": "^2.5.2",
     "@types/jasmine": "~4.3.0",
